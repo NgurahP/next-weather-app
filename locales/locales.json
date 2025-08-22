@@ -1,0 +1,14 @@
+{
+    "en":{
+        "placeholder":"Find your city...",
+        "Feels_like":"Feels like",
+        "Humidity":"Humidity",
+        "Wind":"Wind"
+    },
+    "id":{
+        "placeholder":"Temukan kotamu...",
+        "Feels_like":"Temperatur",
+        "Humidity":"Kelembaban",
+        "Wind":"Kecepatan angin"
+    }
+}
